@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**Abdelaleem26/Abdelaleem26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Abdelaleem Gamal
+Junior Full-Stack Developer from Mansoura, Egypt. I build Laravel backends with PHP and MySQL, Sanctum-secured REST APIs, and lightweight mobile-first front ends.
+## Tech
+PHP · Laravel · Sanctum · Eloquent · MySQL · SQLite · REST APIs · Blade · PHPUnit · Postman · Git · Docker · Node.js · HTML · CSS · JavaScript
+## Featured projects
+- [Laravel HR System](https://github.com/Abdelaleem26/laravel-hr-system) — employee management backend: Sanctum auth, four roles via policies, attendance, leave, payroll, tasks.
+- [Portfolio](https://abdelaleem26.github.io/portfolio/) — projects, skills and services.
+- [Chat Room](https://github.com/Abdelaleem26/chat-room) — dependency-free Node.js chat server with CLI client and HTTP API.
+- Business websites: [Banda store](https://abdelaleem26.github.io/banda-store/), [Haj Sobhi menu](https://abdelaleem26.github.io/haj-sobhi-restaurant-menu/), [Lulu dental clinic](https://abdelaleem26.github.io/lulu-dental-clinic-landing/)
+## Contact
+- LinkedIn: https://www.linkedin.com/in/abdelaleem-gamal
+Open to junior backend / full-stack roles, remote, and freelance work.
