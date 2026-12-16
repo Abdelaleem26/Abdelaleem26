@@ -5,7 +5,7 @@ Junior Full-Stack Developer from Mansoura, Egypt. I build complete Laravel syste
 Third-year Computer Science student at Kafr El-Sheikh University. Completed the NTI Full Stack PHP program in December 2026.
 
 ## Tech
-PHP · Laravel · Sanctum · Eloquent · MySQL · SQLite · REST APIs · Blade · PHPUnit · Postman · Git · Docker · Node.js · HTML · CSS · JavaScript
+PHP · Laravel · Sanctum · Eloquent · MySQL · SQLite · REST APIs · Blade · PHPUnit · Postman · Git · Node.js · HTML · CSS · JavaScript
 
 ## Featured projects
 - [Laravel HR System](https://github.com/Abdelaleem26/laravel-hr-system) — employee management system: Sanctum auth, four roles via policies, attendance, leave, payroll, tasks, and an admin dashboard.
